@@ -1,1 +1,1 @@
-node:24.20.0 registry.cn-hangzhou.aliyuncs.com/h3c-payby/k8s:node24.20.0
+node:14.21.3 registry.cn-hangzhou.aliyuncs.com/h3c-payby/k8s:node14.21.3
