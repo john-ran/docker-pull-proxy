@@ -1,1 +1,1 @@
-node:14.21.3 registry.cn-hangzhou.aliyuncs.com/h3c-payby/k8s:node14.21.3
+python:3.12-slim registry.cn-hangzhou.aliyuncs.com/h3c-payby/k8s:python-3.12-slim
